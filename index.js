@@ -7,7 +7,7 @@
 //   lib/walk.js         every file under a folder
 //   lib/packages.js     a package's list, the modules packages carry
 //   platform-state.js   the Platform State Report
-export { ORGS, STATUSES, orgOf, orgsHere, packagesAll, isActive, packagesHere, givenOf, checkList } from './lib/orgs.js'
+export { ORGS, STATUSES, orgOf, orgsHere, packagesAll, isActive, packagesHere } from './lib/orgs.js'
 export { oursOf, skipOurs } from './lib/ours.js'
 export { PLATFORMS } from './lib/platforms.js'
 export { closure, oursIn } from './lib/closure.js'

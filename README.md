@@ -8,7 +8,8 @@ is for; what a set of our modules runs on, all the way down; a
 package's list and the modules it carries; and the Platform State
 Report over them all. Read from a root's folders and `package.json`
 files, nothing written. Offered by `haiccing/base-engineering-platform`,
-whose `run.js` calls `report`; the tools import it by path.
+whose `run.js` calls `report`; `base-package-builder` imports it by
+name, the tools by path.
 
 ## Links
 
@@ -23,9 +24,8 @@ organisations its packages may depend on; the five statuses
 (`STATUSES`); a package named `<org>/<package>` always. The packages
 under a root, every one whatever its state (`packagesAll`), or the
 active ones, their status `active` (`packagesHere`, `isActive`; a list
-given as `active` replaces the status, for a test); the packages a tool
-is given (`givenOf`); a list checked against its organisation
-(`checkList`); the organisations with a folder (`orgsHere`, `orgOf`).
+given as `active` replaces the status, for a test); the organisations
+with a folder (`orgsHere`, `orgOf`).
 
 ## ours.js
 

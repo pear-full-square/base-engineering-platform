@@ -13,7 +13,7 @@
 //              principal); nextBuild, [{ module, change, commit }], the
 //              modules its next build changes: changed, a module whose
 //              source differs from its copy under modules/<org>/<module>/
-//              (compared as tools/package-assemble.js copies it,
+//              (compared as base-package-builder's package-assemble.js copies it,
 //              lib/ours.js's skipOurs; package.json without status,
 //              pending, signoff); added, a module its closure gives
 //              (lib/packages.js, carriedBy) with no copy; dropped, a copy
@@ -64,7 +64,7 @@ function copiesIn (dev, pkg) {
 const withoutState = f => { const pj = readJson(f); for (const k of STATE) delete pj[k]; return JSON.stringify(pj) }
 
 // Whether a module's source and a package's copy of it differ, file by
-// file as tools/package-assemble.js copies it: the paths, links, exec bits and
+// file as base-package-builder's package-assemble.js copies it: the paths, links, exec bits and
 // bytes; its package.json without its state.
 function differs (source, copy) {
   const a = walk(source, { skip: skipOurs })
