@@ -1,0 +1,23 @@
+{
+  "name": "base-engineering-platform",
+  "version": "0.1.0",
+  "description": "Module: the SPLectrum engineering platform as data, its organisations, packages and modules and their state, and the Platform State Report over them.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "brittle-bare test/*.test.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "brittle": "4.5.0"
+  },
+  "status": "active",
+  "pending": [
+    "The organisations, and what each one is, read from their GitHub profiles through a boundary fetch; hard-coded until then.",
+    "Not yet an mrepo with XPath selection: its unit to be designed.",
+    "The organisations, packages and their state to be read from the sources' structure (<org>/, manifest.json, each bundle's package.json), not from a source tree's folders.",
+    "The Platform State Report a program over a source tree, to be a selection over the platform's data.",
+    "Not yet a protocol action through the dispatcher.",
+    "A status not one of the five is to be a problem of the Platform State Report."
+  ]
+}
