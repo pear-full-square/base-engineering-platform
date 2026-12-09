@@ -67,12 +67,13 @@ status, and every module of ours, from their `package.json` files and
 folders. A package: its `status`, `pending`, `signoff`, its top-level
 modules, its list but itself (`install`), the packages whose list names
 it (`dependents`), the modules it is the principal of (`principalOf`),
-the modules its next build changes (`nextBuild`: a copy changed, a
-module added, a copy dropped, with the last commit of its source). A
-module: its `status`, `pending`, the modules of ours its own code
-imports, the packages naming it principal, those carrying a copy. The
-problems (a module with no principal or more than one, a list naming a
-package not there), said, not failed.
+the modules its next build changes (`nextBuild`: a copy changed, its
+`package.json` compared without its state; a module added, a copy
+dropped; with the last commit of its source). A module: its `status`,
+`pending`, the modules of ours its own code imports, the packages naming
+it principal, those carrying a copy. The problems (a module with no
+principal or more than one, a list naming a package not there), said,
+not failed.
 
 ```sh
 bare platform-state.js [--json] [--root=<folder>]

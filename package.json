@@ -18,6 +18,7 @@
     "The organisations, packages and their state to be read from the sources' structure (<org>/, manifest.json, each bundle's package.json), not from a source tree's folders.",
     "The Platform State Report a program over a source tree, to be a selection over the platform's data.",
     "Not yet a protocol action through the dispatcher.",
-    "A status not one of the five is to be a problem of the Platform State Report."
+    "A status not one of the five is to be a problem of the Platform State Report.",
+    "nextBuild to tell an info change from a change of code: the state compared as the copy holds it."
   ]
 }
